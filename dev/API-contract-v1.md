@@ -35,11 +35,11 @@ Only endpoints 1, 2, 3, 11 work before consent. All others return 403 consent_re
 - **Memories:** add-only in Phase 1; the only removal is DELETE /api/data.
 - **No push:** the UI refetches on page focus and every 30 s while the puzzle waits for the partner.
 - **Every response:** Referrer-Policy: no-referrer · Cache-Control: no-store · X-Robots-Tag: noindex · CSP default-src 'self'; frame-ancestors 'none' · X-Content-Type-Options: nosniff · HSTS. No third-party scripts, fonts, analytics.
-- **Logs:** route template, status, time only; never cookie or body (token is only in the fragment). Staging check (Security Lead): no Cookie header appears in any log.; retention 30 days (Log Analytics/App Insights in IaC).
+- **Logs:** route template, status, time only; never cookie or body (token is only in the fragment). Staging check (Security Lead): no Cookie header appears in any log.; retention 30 days (Log Analytics, free allowance; see dev/IaC-notes.md).
 
-## Data (Table Storage, Germany West Central, encryption at rest)
+## Data (Azure Cosmos DB for Table, free tier, West Europe or Germany West Central per dev/IaC-notes.md; encryption at rest; same Azure.Data.Tables SDK and table design)
 Partner(tokenHash, coupleId, role, status) · Couple(coupleId, startDate, createdAt) · Answer(coupleId, day, role, text, at) · Scratch(coupleId, cardId, revealedAt, doneAt) · Memory(coupleId, id, text, author, at) · Consent(coupleId, role, at, textVersion). Every Function authorizes by coupleId taken from the cookie, never from the request.
 
 ## Admin (CLI only, Danial, MFA): create-couple, list (no tokens), revoke, rotate (new token, old hash dead), purge, purge-all (end of test). Links are never printed to the terminal: the CLI writes them to a local file with mode 600, which Danial deletes after sending.
-**Table Storage:** soft delete and versioning OFF, so purge really deletes (verify in IaC).
+**Backups:** Cosmos DB periodic backup only (no continuous), shortest retention; purge removes live data at once, backup copies expire per dev/IaC-notes.md (to be stated in the privacy notice).
 ## Go/stop counters (Phase 1) are derived from Answer/Scratch timestamps, no extra table. Estimates unchanged: backend 15 pd, frontend 15 pd. Cut order: counters, animations.
