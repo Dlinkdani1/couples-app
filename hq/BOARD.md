@@ -11,7 +11,7 @@
 ## Next
 | ID | Owner | Task | Due |
 |---|---|---|---|
-| DEV-3 | Dev Lead | Lock API contract between backend and frontend | 16 Dec |
+| ~~DEV-3~~ | Dev Lead | API contract v1 locked (PR #1, merged 13 Dec) | done |
 | — | Owner | Confirm scope freeze | 18 Dec |
 | — | Owner | Azure subscription with MFA | 18 Dec |
 | — | Owner | Legal check, fill in name/address/email | 23 Dec |
