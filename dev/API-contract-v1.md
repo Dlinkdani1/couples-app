@@ -3,7 +3,7 @@ Supersedes v0. JSON under /api/*, same-origin only (no CORS). German texts come 
 
 ## Auth and session
 - Admin CLI creates a couple and prints two links `https://<host>/c#{token}` (A and B); the token sits in the URL fragment, so it is never sent to the server, never in access logs or Referer. Token = 128-bit CSPRNG, base64url, stored only as SHA-256 hash.
-- `/c` serves the static app shell. The app reads `location.hash`, calls POST /api/session {token}, then clears the hash (history.replace).
+- `/c` serves the static app shell. The app reads `location.hash`, calls POST /api/session {token}, then calls history.replaceState right after the POST returns. The fragment never goes into an API URL, error reporting or telemetry.
 - Success sets cookie `s` (value = token; HttpOnly, Secure, SameSite=Strict, Path=/api, Max-Age 90 days). Every request re-hashes it, so revoke/rotate takes effect at once. Cookie is never logged.
 - All non-GET requests need header `X-App: 1` (else 403 {}).
 - Rate limit on POST /api/session: 10 failed tries per IP per 15 min → 429 {} + Retry-After: 900. Other endpoints: 60 req/min per session.
@@ -34,11 +34,12 @@ Only endpoints 1, 2, 3, 11 work before consent. All others return 403 consent_re
 - **Cards and dates are shared per couple:** either partner may reveal or mark done; both see it. No undo.
 - **Memories:** add-only in Phase 1; the only removal is DELETE /api/data.
 - **No push:** the UI refetches on page focus and every 30 s while the puzzle waits for the partner.
-- **Every response:** Referrer-Policy: no-referrer · Cache-Control: no-store · X-Robots-Tag: noindex · CSP default-src 'self' · HSTS. No third-party scripts, fonts, analytics.
-- **Logs:** route template, status, time only; never cookie or body (token is only in the fragment); retention 30 days (Log Analytics/App Insights in IaC).
+- **Every response:** Referrer-Policy: no-referrer · Cache-Control: no-store · X-Robots-Tag: noindex · CSP default-src 'self'; frame-ancestors 'none' · X-Content-Type-Options: nosniff · HSTS. No third-party scripts, fonts, analytics.
+- **Logs:** route template, status, time only; never cookie or body (token is only in the fragment). Staging check (Security Lead): no Cookie header appears in any log.; retention 30 days (Log Analytics/App Insights in IaC).
 
 ## Data (Table Storage, Germany West Central, encryption at rest)
 Partner(tokenHash, coupleId, role, status) · Couple(coupleId, startDate, createdAt) · Answer(coupleId, day, role, text, at) · Scratch(coupleId, cardId, revealedAt, doneAt) · Memory(coupleId, id, text, author, at) · Consent(coupleId, role, at, textVersion). Every Function authorizes by coupleId taken from the cookie, never from the request.
 
-## Admin (CLI only, Danial, MFA): create-couple, list (no tokens), revoke, rotate (new token, old hash dead), purge.
+## Admin (CLI only, Danial, MFA): create-couple, list (no tokens), revoke, rotate (new token, old hash dead), purge, purge-all (end of test). Links are never printed to the terminal: the CLI writes them to a local file with mode 600, which Danial deletes after sending.
+**Table Storage:** soft delete and versioning OFF, so purge really deletes (verify in IaC).
 ## Go/stop counters (Phase 1) are derived from Answer/Scratch timestamps, no extra table. Estimates unchanged: backend 15 pd, frontend 15 pd. Cut order: counters, animations.
