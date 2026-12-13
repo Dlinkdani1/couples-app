@@ -1,5 +1,5 @@
 # MKT-3: Content draft (Marketing Lead, 13 Dec 2026)
-Status: APPROVED by the owner on 13 Dec 2026 (legal texts: owner still checks legally). Legal texts are not legal advice.
+Status: APPROVED by the owner on 13 Dec 2026 (legal texts: owner still checks legally; consent line on sensitive data added and approved 13 Dec). Legal texts are not legal advice.
 
 ## 1) 14 puzzles (answer = compound word, each partner gets one half)
 | # | Title | Clue A | Clue B | Answer | Hint (letters, first letter; ü/ä/ö = 1 letter) | Risk |
@@ -34,6 +34,7 @@ Die Daten liegen bei Microsoft Azure in Deutschland (Region Germany West Central
 Nach dem Test werden alle Daten gelöscht.
 Du kannst jederzeit Deine Daten löschen oder die Einwilligung widerrufen, mit dem Löschen-Button in der App oder per E-Mail an [EMAIL].
 Die Teilnahme ist freiwillig und ab 18 Jahren.
+Bitte trage im Erinnerungsbuch keine sensiblen Daten ein. Falls Du im Erinnerungsbuch trotzdem persönliche Dinge (z. B. Gesundheit oder Intimes) einträgst, willigst Du ausdrücklich ein, dass diese gespeichert werden – nur für Euch beide sichtbar (Art. 9 Abs. 2 lit. a DSGVO).
 Mehr dazu in der Datenschutzerklärung (Link).
 [ ] Ja, ich willige in die Verarbeitung meiner Daten wie beschrieben ein. [Teilnehmen]
 
