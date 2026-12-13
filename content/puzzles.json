@@ -1,0 +1,172 @@
+[
+ {
+  "id": 1,
+  "title": "Kalt trifft hoch",
+  "clueA": "Erste Hälfte des Wortes: kalt, süß, im Sommer in der Waffel.",
+  "clueB": "Zweite Hälfte des Wortes: groß und hoch, man wandert darauf.",
+  "answer": "Eisberg",
+  "acceptedAnswers": [
+   "Eisberg"
+  ],
+  "hint": "Ein Wort mit 7 Buchstaben, es beginnt mit E.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 2,
+  "title": "Gelb und duftend",
+  "clueA": "Erste Hälfte: der Stern, der uns am Tag wärmt.",
+  "clueB": "Zweite Hälfte: wächst im Garten und wird verschenkt.",
+  "answer": "Sonnenblume",
+  "acceptedAnswers": [
+   "Sonnenblume"
+  ],
+  "hint": "Ein Wort mit 11 Buchstaben, es beginnt mit S.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 3,
+  "title": "Für kalte Tage",
+  "clueA": "Erste Hälfte: Daran trägst Du Deinen Ring.",
+  "clueB": "Zweite Hälfte: Man zieht ihn an die Füße.",
+  "answer": "Handschuh",
+  "acceptedAnswers": [
+   "Handschuh"
+  ],
+  "hint": "Ein Wort mit 9 Buchstaben, es beginnt mit H.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 4,
+  "title": "Nach dem Schauer",
+  "clueA": "Erste Hälfte: Nasses von oben, Schirm nötig.",
+  "clueB": "Zweite Hälfte: Damit schießt man Pfeile.",
+  "answer": "Regenbogen",
+  "acceptedAnswers": [
+   "Regenbogen"
+  ],
+  "hint": "Ein Wort mit 10 Buchstaben, es beginnt mit R.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 5,
+  "title": "Wachmacher",
+  "clueA": "Erste Hälfte: braun, heiß, macht morgens wach.",
+  "clueB": "Zweite Hälfte: hat einen Henkel, daraus trinkt man.",
+  "answer": "Kaffeetasse",
+  "acceptedAnswers": [
+   "Kaffeetasse"
+  ],
+  "hint": "Ein Wort mit 11 Buchstaben, es beginnt mit K.",
+  "solvableAloneRisk": "mid"
+ },
+ {
+  "id": 6,
+  "title": "Nachtlicht",
+  "clueA": "Erste Hälfte: Er wechselt nachts seine Gestalt.",
+  "clueB": "Zweite Hälfte: Papiergeld, zum Beispiel fünfzig Euro.",
+  "answer": "Mondschein",
+  "acceptedAnswers": [
+   "Mondschein"
+  ],
+  "hint": "Ein Wort mit 10 Buchstaben, es beginnt mit M.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 7,
+  "title": "Verliebt",
+  "clueA": "Erste Hälfte: Das Organ, das für Verliebte steht.",
+  "clueB": "Zweite Hälfte: Ein Hieb, zum Beispiel beim Boxen.",
+  "answer": "Herzschlag",
+  "acceptedAnswers": [
+   "Herzschlag"
+  ],
+  "hint": "Ein Wort mit 10 Buchstaben, es beginnt mit H.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 8,
+  "title": "Winterfigur",
+  "clueA": "Erste Hälfte: weiß, kalt, fällt im Winter.",
+  "clueB": "Zweite Hälfte: das Gegenteil von Frau.",
+  "answer": "Schneemann",
+  "acceptedAnswers": [
+   "Schneemann"
+  ],
+  "hint": "Ein Wort mit 10 Buchstaben, es beginnt mit S.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 9,
+  "title": "Wünsch Dir was",
+  "clueA": "Erste Hälfte: Nachts funkeln viele davon am Himmel.",
+  "clueB": "Zweite Hälfte: Wenn Dir etwas ___ ist, ist es Dir egal.",
+  "answer": "Sternschnuppe",
+  "acceptedAnswers": [
+   "Sternschnuppe"
+  ],
+  "hint": "Ein Wort mit 13 Buchstaben, es beginnt mit S.",
+  "solvableAloneRisk": "mid"
+ },
+ {
+  "id": 10,
+  "title": "Leseplatz",
+  "clueA": "Erste Hälfte: Man liest sie, sie haben Seiten.",
+  "clueB": "Zweite Hälfte: Möbel mit Brettern zum Abstellen.",
+  "answer": "Bücherregal",
+  "acceptedAnswers": [
+   "Bücherregal",
+   "Buecherregal"
+  ],
+  "hint": "Ein Wort mit 11 Buchstaben, es beginnt mit B.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 11,
+  "title": "Sonntagsduft",
+  "clueA": "Erste Hälfte: Obst vom Baum, rot oder grün.",
+  "clueB": "Zweite Hälfte: Gebackenes, Sonntag zum Kaffee.",
+  "answer": "Apfelkuchen",
+  "acceptedAnswers": [
+   "Apfelkuchen"
+  ],
+  "hint": "Ein Wort mit 11 Buchstaben, es beginnt mit A.",
+  "solvableAloneRisk": "mid"
+ },
+ {
+  "id": 12,
+  "title": "Gemütlich",
+  "clueA": "Erste Hälfte: Möbel zum Fernsehen.",
+  "clueB": "Zweite Hälfte: weich, für den Kopf im Bett.",
+  "answer": "Sofakissen",
+  "acceptedAnswers": [
+   "Sofakissen"
+  ],
+  "hint": "Ein Wort mit 10 Buchstaben, es beginnt mit S.",
+  "solvableAloneRisk": "mid"
+ },
+ {
+  "id": 13,
+  "title": "Abendroutine",
+  "clueA": "Erste Hälfte: Davon hat man meist 32.",
+  "clueB": "Zweite Hälfte: hat Borsten, damit putzt man.",
+  "answer": "Zahnbürste",
+  "acceptedAnswers": [
+   "Zahnbürste",
+   "Zahnbuerste"
+  ],
+  "hint": "Ein Wort mit 10 Buchstaben, es beginnt mit Z.",
+  "solvableAloneRisk": "low"
+ },
+ {
+  "id": 14,
+  "title": "Silvester",
+  "clueA": "Erste Hälfte: heiß, flackert im Kamin.",
+  "clueB": "Zweite Hälfte: Fabrik, oder ein Kunst___.",
+  "answer": "Feuerwerk",
+  "acceptedAnswers": [
+   "Feuerwerk"
+  ],
+  "hint": "Ein Wort mit 9 Buchstaben, es beginnt mit F.",
+  "solvableAloneRisk": "low"
+ }
+]

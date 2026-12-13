@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "title": "Blanket-Kino",
+  "text": "Baut aus Decken und Kissen eine Höhle, wählt gemeinsam einen Film und schaltet die Handys aus.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 120
+ },
+ {
+  "id": 2,
+  "title": "Mini-Koch-Duell",
+  "text": "Jeder kocht aus denselben drei Zutaten ein Gericht. Der Verlierer macht den Abwasch.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 90
+ },
+ {
+  "id": 3,
+  "title": "Lichterspaziergang",
+  "text": "Geht abends durch beleuchtete Straßen, nehmt einen heißen Tee im Becher mit, und jeder zeigt dem anderen das schönste Licht.",
+  "cost": "low",
+  "place": "out",
+  "minutes": 60
+ },
+ {
+  "id": 4,
+  "title": "Spaziergang ohne Handy",
+  "text": "Geht eine Runde, Handys bleiben zu Hause. Wer zuerst nach dem Handy greift, wollte nur die Uhrzeit wissen.",
+  "cost": "free",
+  "place": "out",
+  "minutes": 60
+ },
+ {
+  "id": 5,
+  "title": "Fragenabend",
+  "text": "Stellt Euch abwechselnd je fünf Fragen, die Ihr noch nie gestellt habt, zum Beispiel: Was war Dein schönster Tag als Kind?",
+  "cost": "free",
+  "place": "home",
+  "minutes": 60
+ },
+ {
+  "id": 6,
+  "title": "Brettspiel-Abend",
+  "text": "Wählt ein Spiel aus. Der Verlierer wählt den Snack fürs nächste Mal.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 90
+ },
+ {
+  "id": 7,
+  "title": "Foto-Spaziergang",
+  "text": "Jeder macht 10 Fotos von Dingen, die ihn an den anderen erinnern. Zeigt sie Euch danach.",
+  "cost": "free",
+  "place": "out",
+  "minutes": 60
+ },
+ {
+  "id": 8,
+  "title": "Küchen-Tanz",
+  "text": "Eine Playlist, Eure Küche, drei Songs. Keiner darf sitzen bleiben.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 30
+ },
+ {
+  "id": 9,
+  "title": "Pizza selber backen",
+  "text": "Teig, Belag, Ofen. Jeder belegt eine Hälfte nach dem Geschmack des anderen.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 90
+ },
+ {
+  "id": 10,
+  "title": "Sterne schauen",
+  "text": "Decke mitnehmen, Platz mit wenig Licht suchen und jeder sucht ein Sternbild. Wünsch Dir etwas.",
+  "cost": "free",
+  "place": "out",
+  "minutes": 60
+ },
+ {
+  "id": 11,
+  "title": "Heißgetränke-Test",
+  "text": "Probiert zwei neue heiße Getränke, zum Beispiel Chai oder Kakao mit Gewürzen. Jeder tippt vorher, welches der andere besser findet.",
+  "cost": "low",
+  "place": "out",
+  "minutes": 60
+ },
+ {
+  "id": 12,
+  "title": "Neues Café",
+  "text": "Geht in ein Café, in dem Ihr beide noch nie wart, und bestellt das Getränk des anderen.",
+  "cost": "mid",
+  "place": "out",
+  "minutes": 90
+ },
+ {
+  "id": 13,
+  "title": "Brief an uns",
+  "text": "Schreibt jeder einen kurzen Brief an Euch in einem Jahr und legt beide in einen Umschlag.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 30
+ },
+ {
+  "id": 14,
+  "title": "Second-Hand-Schatzsuche",
+  "text": "Budget 5 Euro pro Person in einem Second-Hand-Laden. Findet das lustigste Geschenk für den anderen.",
+  "cost": "low",
+  "place": "out",
+  "minutes": 90
+ },
+ {
+  "id": 15,
+  "title": "Bastel-Abend",
+  "text": "Gestaltet gemeinsam eine Postkarte oder Collage für ein Erinnerungsstück von Euch.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 90
+ },
+ {
+  "id": 16,
+  "title": "Frühstück im Bett",
+  "text": "Einer bereitet das Frühstück vor, der andere darf liegen bleiben. Das nächste Mal tauscht Ihr.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 60
+ },
+ {
+  "id": 17,
+  "title": "Wohnzimmer-Karaoke",
+  "text": "Jeder wählt zwei Songs für den anderen. Es zählt der Mut, nicht die Töne.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 60
+ },
+ {
+  "id": 18,
+  "title": "Eislaufen",
+  "text": "Geht in eine Eishalle oder auf eine Eisbahn. Wer öfter fällt, bekommt eine heiße Schokolade spendiert.",
+  "cost": "mid",
+  "place": "out",
+  "minutes": 90
+ },
+ {
+  "id": 19,
+  "title": "Touristen im eigenen Ort",
+  "text": "Besucht einen Ort in Eurer Stadt wie Touristen und macht ein Selfie mit dem besten Motiv.",
+  "cost": "free",
+  "place": "out",
+  "minutes": 120
+ },
+ {
+  "id": 20,
+  "title": "Mocktail-Bar",
+  "text": "Mixt je zwei alkoholfreie Getränke, gebt ihnen Namen und bewertet sie mit 1 bis 10.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 60
+ },
+ {
+  "id": 21,
+  "title": "Puzzle-Abend",
+  "text": "Ein Puzzle mit 500 Teilen. Ihr seid fertig, wenn das letzte Teil sitzt.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 120
+ },
+ {
+  "id": 22,
+  "title": "Traumreise planen",
+  "text": "Plant eine Reise, die Ihr nie machen werdet, mit Ziel, Hotel und drei Aktivitäten.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 45
+ },
+ {
+  "id": 23,
+  "title": "Kinoabend",
+  "text": "Geht ins Kino. Der Film wird per Münzwurf gewählt.",
+  "cost": "mid",
+  "place": "out",
+  "minutes": 150
+ },
+ {
+  "id": 24,
+  "title": "Wald-Schatzsuche",
+  "text": "Jeder versteckt einen kleinen Schatz, zum Beispiel einen besonderen Stein, und der andere sucht ihn.",
+  "cost": "free",
+  "place": "out",
+  "minutes": 90
+ },
+ {
+  "id": 25,
+  "title": "Dankbarkeits-Runde",
+  "text": "Jeder nennt drei Dinge, für die er am anderen dankbar ist.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 20
+ },
+ {
+  "id": 26,
+  "title": "Mal-Duell",
+  "text": "Zeichnet Euch gegenseitig in 5 Minuten. Das schlechteste Bild kommt an den Kühlschrank.",
+  "cost": "low",
+  "place": "home",
+  "minutes": 60
+ },
+ {
+  "id": 27,
+  "title": "Bowling",
+  "text": "Zwei Runden. Wer verliert, trägt beim Heimweg die Tasche.",
+  "cost": "mid",
+  "place": "out",
+  "minutes": 90
+ },
+ {
+  "id": 28,
+  "title": "Heiße Schokolade draußen",
+  "text": "Nehmt Euch ein Heißgetränk mit und trinkt es auf einer Bank. Erzählt Euch von Eurem ersten Eindruck vom anderen.",
+  "cost": "low",
+  "place": "out",
+  "minutes": 45
+ },
+ {
+  "id": 29,
+  "title": "Alte Fotos",
+  "text": "Schaut Euch zehn Fotos aus Eurer gemeinsamen Zeit an. Jeder erzählt, was ihm dazu einfällt.",
+  "cost": "free",
+  "place": "home",
+  "minutes": 60
+ },
+ {
+  "id": 30,
+  "title": "Überraschungs-Menü",
+  "text": "Geht essen. Jeder bestellt für den anderen, ohne dass er es vorher weiß.",
+  "cost": "mid",
+  "place": "out",
+  "minutes": 120
+ }
+]

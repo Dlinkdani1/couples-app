@@ -1,0 +1,24 @@
+# Board (status as of 13 Dec 2026)
+
+## Done
+- MKT-1, MKT-2: idea research (files still on Sulfur, to be copied into marketing/research/)
+- Spec section 1 (overview, goals): approved (file on Sulfur, to be copied into hq/specs/design_draft.md)
+- Spec section 2 (technical plan): approved, hq/specs/design_draft_section2_technical_plan.md
+- DEV-1/DEV-2: scope + estimates, API contract v0 (dev/API-contract-v0.md)
+- SEC-1: Phase-1 security requirements (security/SEC-1-requirements.md)
+- MKT-3: 14 puzzles, 30 dates, consent, privacy notice + Impressum drafts: owner-approved (content/, marketing/)
+
+## Next
+| ID | Owner | Task | Due |
+|---|---|---|---|
+| DEV-3 | Dev Lead | Lock API contract between backend and frontend | 16 Dec |
+| — | Owner | Confirm scope freeze | 18 Dec |
+| — | Owner | Azure subscription with MFA | 18 Dec |
+| — | Owner | Legal check, fill in name/address/email | 23 Dec |
+| — | Owner | Send recruiting WhatsApps, target 30 yeses | 5 Jan |
+| SEC-2 | Security Lead | Review on staging | 4–6 Jan |
+| — | All | Test start | 9 Jan |
+| — | Owner | Go/stop | 24 Jan |
+
+## Open decisions
+- Adults-only intimacy game: parked, owner decides later.
