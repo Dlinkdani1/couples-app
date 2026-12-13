@@ -26,7 +26,7 @@ function register(name, route, method) {
       }
       const ip = (headers['x-forwarded-for'] || '').split(',')[0].trim().replace(/:\d+$/, '') || 'unknown';
       try {
-        const r = await handle(name, { method, headers, body, ip }, { store: await getStore(), limiter });
+        const r = await handle(name, { method, headers, body, ip, params: request.params }, { store: await getStore(), limiter });
         const h = { ...SECURITY_HEADERS };
         if (r.cookie) h['Set-Cookie'] = r.cookie;
         if (r.retryAfter) h['Retry-After'] = String(r.retryAfter);
@@ -45,3 +45,8 @@ register('consent', 'consent', 'POST');
 register('puzzle', 'puzzle/today', 'GET');
 register('answer', 'puzzle/today/answer', 'POST');
 register('data', 'data', 'DELETE');
+register('cards', 'cards', 'GET');
+register('reveal', 'cards/{id}/reveal', 'POST');
+register('done', 'cards/{id}/done', 'POST');
+register('memories', 'memories', 'GET');
+register('memoryAdd', 'memories', 'POST');

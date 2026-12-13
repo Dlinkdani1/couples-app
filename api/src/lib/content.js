@@ -12,4 +12,6 @@ function load(name) {
 }
 let puzzles;
 function getPuzzles() { return (puzzles ||= load('puzzles.json')); }
-module.exports = { getPuzzles };
+let dates;
+function getDates() { return (dates ||= load('dates.json')); }
+module.exports = { getPuzzles, getDates };

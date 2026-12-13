@@ -24,4 +24,4 @@ Open Partner A's link in one browser, Partner B's in another (or a private windo
 - Cloud container: same commands; forward port 4280. Windows may ask once to allow Functions/Azurite through the firewall (local only is fine).
 - Layout: `app/` static German UI + `staticwebapp.config.json` (headers); `api/` Azure Functions v4 (`src/lib/handlers.js` = contract v1 logic); `admin/cli.js`; `content/` owner-approved, copied to `api/content` by `scripts/prepare.js`.
 - Later on Azure: set `TABLES_CONNECTION` to the Cosmos DB for Table connection string; the code stays the same.
-- Scope of this slice: session, me, consent, puzzle, answer, delete data. Cards and memories come later. Rate limiting is per Function instance only (fine locally; revisit before staging).
+- Scope: session, me, consent, puzzle, answer, cards (reveal, done), memories (add-only), delete data. Rate limiting is per Function instance only (fine locally; revisit before staging).
