@@ -3,8 +3,9 @@
 const { hashToken, TOKEN_RE } = require('./crypto');
 const { today, daysBetween } = require('./clock');
 const { matches } = require('./match');
-const { getPuzzles } = require('./content');
+const { getPuzzles, getDates } = require('./content');
 const { purgeCouple } = require('./store');
+const { newId } = require('./crypto');
 
 const CONSENT_VERSION = '2026-12-13';
 const COOKIE = 's';
@@ -73,6 +74,25 @@ async function puzzleView(store, a) {
   };
 }
 
+
+const cardKey = (id) => String(id).padStart(2, '0');
+function cardView(card, row) {
+  const revealed = !!(row && row.revealedAt);
+  return {
+    id: card.id, revealed, done: !!(row && row.doneAt),
+    title: revealed ? card.title : null, text: revealed ? card.text : null,
+    cost: card.cost, place: card.place, minutes: card.minutes,
+  };
+}
+function findCard(id) {
+  const n = /^\d{1,3}$/.test(String(id)) ? Number(id) : NaN;
+  return getDates().find((c) => c.id === n) || null;
+}
+async function isRevealed(store, coupleId, id) {
+  const row = await store.get('Scratch', coupleId, cardKey(id));
+  return !!(row && row.revealedAt);
+}
+
 async function handle(name, req, { store, limiter }) {
   const write = req.method !== 'GET';
   if (write && req.headers['x-app'] !== '1') return { status: 403, body: {} };
@@ -117,6 +137,39 @@ async function handle(name, req, { store, limiter }) {
     if (await store.get('Answer', a.coupleId, `${date}-${a.role}`)) return conflict();
     await store.put('Answer', a.coupleId, `${date}-${a.role}`, { day: date, role: a.role, text, at: new Date().toISOString() });
     return puzzleView(store, a);
+  }
+  if (name === 'cards') {
+    const rows = new Map((await store.list('Scratch', a.coupleId)).map((r) => [r.rowKey, r]));
+    return { status: 200, body: getDates().map((c) => cardView(c, rows.get(cardKey(c.id)))) };
+  }
+  if (name === 'reveal' || name === 'done') {
+    const card = findCard(req.params && req.params.id);
+    if (!card) return NOT_FOUND;
+    const row = (await store.get('Scratch', a.coupleId, cardKey(card.id))) || { cardId: card.id };
+    if (name === 'reveal') {
+      if (!row.revealedAt) { row.revealedAt = new Date().toISOString(); await store.put('Scratch', a.coupleId, cardKey(card.id), row); }
+    } else {
+      if (!row.revealedAt) return conflict();
+      if (!row.doneAt) { row.doneAt = new Date().toISOString(); await store.put('Scratch', a.coupleId, cardKey(card.id), row); }
+    }
+    return { status: 200, body: cardView(card, row) };
+  }
+  if (name === 'memories') {
+    const rows = (await store.list('Memory', a.coupleId)).sort((x, y) => (x.rowKey < y.rowKey ? 1 : -1));
+    return { status: 200, body: rows.map((m) => ({ id: m.rowKey, text: m.text, author: m.author === a.role ? 'me' : 'partner', at: m.at, cardId: m.cardId ?? null })) };
+  }
+  if (name === 'memoryAdd') {
+    const text = typeof body.text === 'string' ? body.text.trim() : '';
+    if (text.length < 1 || text.length > 2000) return invalid();
+    let cardId = null;
+    if (body.cardId !== undefined && body.cardId !== null) {
+      if (!Number.isInteger(body.cardId) || !findCard(body.cardId) || !(await isRevealed(store, a.coupleId, body.cardId))) return invalid();
+      cardId = body.cardId;
+    }
+    const at = new Date().toISOString();
+    const id = at + '-' + newId();
+    await store.put('Memory', a.coupleId, id, { text, author: a.role, at, cardId });
+    return { status: 201, body: { id, text, author: 'me', at, cardId } };
   }
   return NOT_FOUND;
 }
