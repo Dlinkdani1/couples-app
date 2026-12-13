@@ -1,0 +1,23 @@
+{
+  "name": "couples-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Couples app, Phase 1 local test environment",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "predev": "node scripts/prepare.js",
+    "dev": "concurrently -k -n azurite,swa \"azurite --silent --skipApiVersionCheck --location .azurite --debug false\" \"swa start app --api-location api --port 4280\"",
+    "test": "node scripts/prepare.js && node --test",
+    "admin": "node admin/cli.js"
+  },
+  "devDependencies": {
+    "@azure/static-web-apps-cli": "^2.0.2",
+    "azure-functions-core-tools": "^4.0.5",
+    "azurite": "^3.31.0",
+    "concurrently": "^9.0.0"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.2.2",
+    "@azure/functions": "^4.5.0"
+  }
+}

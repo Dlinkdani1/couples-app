@@ -3,3 +3,10 @@ node_modules/
 *.local.json
 local.settings.json
 .DS_Store
+.azurite/
+api/content/
+out/
+*.log
+__azurite_db_*
+__blobstorage__/
+__queuestorage__/

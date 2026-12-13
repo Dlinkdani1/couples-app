@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --bg: #fff8f5; --fg: #2b2330; --card: #ffffff; --accent: #c2410c; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1d1820; --fg: #f3eaf0; --card: #2a2330; --accent: #fb923c; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.5 system-ui, sans-serif; }
+main { max-width: 34rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.card { background: var(--card); border-radius: 1rem; padding: 1.25rem; margin: 1rem 0; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+h1 { font-size: 1.5rem; margin-top: 0; }
+.clue { font-size: 1.25rem; font-weight: 600; }
+.hint, .muted { opacity: .75; font-size: .9rem; }
+input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: .7rem; border-radius: .6rem; border: 1px solid #8884; }
+button { font: inherit; padding: .7rem 1.2rem; border: 0; border-radius: .6rem; background: var(--accent); color: #fff; cursor: pointer; margin-top: .75rem; }
+button.link { background: none; color: inherit; text-decoration: underline; font-size: .85rem; opacity: .7; padding: 0; }
+.ok { color: #15803d; font-weight: 700; } .no { color: #b91c1c; font-weight: 700; }
+.error { color: #b91c1c; }

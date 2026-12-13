@@ -1,0 +1,12 @@
+{
+  "routes": [{ "route": "/c", "rewrite": "/index.html" }],
+  "navigationFallback": { "rewrite": "/index.html", "exclude": ["/api/*", "/*.{css,js}"] },
+  "globalHeaders": {
+    "Referrer-Policy": "no-referrer",
+    "X-Robots-Tag": "noindex",
+    "X-Content-Type-Options": "nosniff",
+    "Cache-Control": "no-store",
+    "Content-Security-Policy": "default-src 'self'; frame-ancestors 'none'",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+  }
+}
