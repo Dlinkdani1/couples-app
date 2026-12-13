@@ -20,6 +20,10 @@
 | — | All | Test start | 9 Jan |
 | — | Owner | Go/stop | 24 Jan |
 
+## DEV-6 scratch cards + memory book (merged 13 Dec, PR #4)
+- Verified by CoS: `npm test` 15/15 pass; backend review (cards hidden until reveal, per-couple keys, cardId checks); frontend has no innerHTML (memory text cannot inject HTML).
+- Unverified: real Functions host routing (two functions on `memories`, `{id}` params), finger scratch on a real phone, screen reader.
+
 ## DEV-5 local test environment (merged 13 Dec, PR #3)
 - Verified by CoS: `npm test` 7/7 pass; code review of token/cookie/consent/purge/admin CLI.
 - Unverified: `npm run dev` (Functions Core Tools + SWA CLI could not be installed in the cloud sessions). Owner's first run on Sulfur is the real test.
