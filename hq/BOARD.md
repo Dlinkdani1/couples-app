@@ -20,5 +20,11 @@
 | — | All | Test start | 9 Jan |
 | — | Owner | Go/stop | 24 Jan |
 
+## Verification log (Chief of Staff, 13 Dec, via web search of learn.microsoft.com)
+- DEV-4 #3 Cosmos DB free tier: VERIFIED. 1000 RU/s + 25 GB free for the account's lifetime; opt in at creation; usage above is billed. https://learn.microsoft.com/en-us/azure/cosmos-db/free-tier
+- DEV-4 #2 SWA region: PARTLY VERIFIED. Official FAQ: managed Functions run in the region chosen at creation; no official region list found. Community Q&A (2021 and 2026) lists 5 regions incl. West Europe, not Germany West Central. Check in the portal at creation.
+- DEV-4 #4 Cosmos periodic backup retention: UNVERIFIED. Read it in the portal at creation and put it in the privacy notice.
+- DEV-4 #1, #6, #7: UNVERIFIED (not searched). Budget alert is the safety net.
+
 ## Open decisions
 - Adults-only intimacy game: parked, owner decides later.
