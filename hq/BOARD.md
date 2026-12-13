@@ -20,6 +20,11 @@
 | — | All | Test start | 9 Jan |
 | — | Owner | Go/stop | 24 Jan |
 
+## DEV-5 local test environment (merged 13 Dec, PR #3)
+- Verified by CoS: `npm test` 7/7 pass; code review of token/cookie/consent/purge/admin CLI.
+- Unverified: `npm run dev` (Functions Core Tools + SWA CLI could not be installed in the cloud sessions). Owner's first run on Sulfur is the real test.
+- For SEC-2: rate limiter keys on the first X-Forwarded-For entry (client-controllable) and is per instance. Low risk with 128-bit tokens; fix before public launch.
+
 ## Verification log (Chief of Staff, 13 Dec, via web search of learn.microsoft.com)
 - DEV-4 #3 Cosmos DB free tier: VERIFIED. 1000 RU/s + 25 GB free for the account's lifetime; opt in at creation; usage above is billed. https://learn.microsoft.com/en-us/azure/cosmos-db/free-tier
 - DEV-4 #2 SWA region: PARTLY VERIFIED. Official FAQ: managed Functions run in the region chosen at creation; no official region list found. Community Q&A (2021 and 2026) lists 5 regions incl. West Europe, not Germany West Central. Check in the portal at creation.
